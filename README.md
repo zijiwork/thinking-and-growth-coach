@@ -1,6 +1,6 @@
 # Thinking and Growth Coach Skill
 
-一个遵循 [Agent Skills](https://agentskills.io/) 标准的**思维与个人成长教练**技能。通过苏格拉底式提问、证据审查、跨学科思维模型与行动反馈闭环，帮助用户训练独立思考、批判性思维、认知升级与长期主义。
+**思维与个人成长教练**技能。通过苏格拉底式提问、证据审查、跨学科思维模型与行动反馈闭环，帮助用户训练独立思考、批判性思维、认知升级与长期主义。
 
 > **核心理念**：AI 不应该成为替代思考的拐杖，而应该成为帮助你建立独立判断能力的训练伙伴。
 
@@ -41,10 +41,10 @@ thinking-and-growth-coach-skill/
 
 ```bash
 # 通用 Agent Skills 目录（适用于 Codex / Antigravity / Cursor 等）
-git clone https://github.com/zijiwork/thinking-and-growth-coach-skill.git ~/.agents/skills/thinking-and-growth-coach
+git clone https://github.com/zijiwork/thinking-and-growth-coach.git ~/.agents/skills/thinking-and-growth-coach
 
 # Claude Code 用户
-git clone https://github.com/zijiwork/thinking-and-growth-coach-skill.git ~/.claude/skills/thinking-and-growth-coach
+git clone https://github.com/zijiwork/thinking-and-growth-coach.git ~/.claude/skills/thinking-and-growth-coach
 ```
 
 > 提示：如果仓库已克隆到本地其他位置，也可以使用软链接 `ln -s` 挂载到上述目录，方便随时 `git pull` 更新。
@@ -52,7 +52,7 @@ git clone https://github.com/zijiwork/thinking-and-growth-coach-skill.git ~/.cla
 ### 方式二：安装到当前项目目录（仅对当前工作区生效）
 
 ```bash
-git clone https://github.com/zijiwork/thinking-and-growth-coach-skill.git .agents/skills/thinking-and-growth-coach
+git clone https://github.com/zijiwork/thinking-and-growth-coach.git .agents/skills/thinking-and-growth-coach
 ```
 
 ---
